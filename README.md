@@ -1,6 +1,6 @@
 # Entrainements-Selma
 
-Appli d'entraînement en uro-néphro (3e année de médecine) : 56 DP, 11 KFP et 220 QI corrigés, classés par chapitre.
+Appli d'entraînement en uro-néphro (3e année de médecine) : 56 DP, 11 KFP et 220 QI corrigés, classés par chapitre. Chaque question des DP et des KFP a son explication dans la correction.
 
 **Adresse :** https://ilysti06-a11y.github.io/Entrainements-Selma/
 
@@ -20,4 +20,4 @@ Les réponses restent sur l'appareil (localStorage) : elles ne passent ni de Saf
 - `manifest.json`, `icons/` : nom et icône de l'appli
 - `fonts/` : polices Source Sans 3, Yeseva One et Caveat, sous licence libre (voir `LICENCES.txt`)
 
-Les corrigés n'ont pas été relus par un enseignant : en cas de désaccord, le collège fait foi.
+Les corrigés et les explications n'ont pas été relus par un enseignant : en cas de désaccord, le collège fait foi.
