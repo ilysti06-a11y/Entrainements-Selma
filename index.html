@@ -30,12 +30,12 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:calc(64px + var(--ht));-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:rgb(233 169 185/.35)}
 a,button,summary,label,input{touch-action:manipulation}
-body{margin:0;color-scheme:light;background:var(--bg);color:var(--ink);font:17px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;color-scheme:light;background:var(--bg);color:var(--ink);font:17px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:hidden;overflow-x:clip}
 h1,h2,h3{margin:0;text-wrap:balance}h1,h2{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.14}
 p{margin:0}a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--pen);outline-offset:2px}
-.wrap{max-width:1080px;margin-inline:auto;padding-inline:max(16px,4vw,var(--ga) + 4px) max(16px,4vw,var(--dr) + 4px)}
+.wrap{max-width:1080px;margin-left:auto;margin-right:auto;padding-left:max(16px,4vw,var(--ga) + 4px);padding-right:max(16px,4vw,var(--dr) + 4px)}
 .main{max-width:760px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border:0;border-radius:24px;background:var(--pen);color:var(--onpen);font-weight:700;text-decoration:none}
 .btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--soft)}
@@ -73,45 +73,45 @@ button{font:inherit;color:inherit;cursor:pointer}
 --fleur:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cdefs%3E%3CradialGradient id='g1' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='46'%3E%3Cstop offset='0.1' stop-color='%23e88fa6'/%3E%3Cstop offset='1' stop-color='%23fad3da'/%3E%3C/radialGradient%3E%3Cpath id='p3' d='M0 0C-17 -6 -22 -32 -8 -42C-3 -45 3 -45 8 -42C22 -32 17 -6 0 0Z'/%3E%3Cg id='pet'%3E%3Cg fill='url(%23g1)' stroke='%23fff' stroke-opacity='.7' stroke-width='1.4'%3E%3Cuse href='%23p3' transform='rotate(0) scale(0.56)'/%3E%3Cuse href='%23p3' transform='rotate(72) scale(0.56)'/%3E%3Cuse href='%23p3' transform='rotate(144) scale(0.56)'/%3E%3Cuse href='%23p3' transform='rotate(216) scale(0.56)'/%3E%3Cuse href='%23p3' transform='rotate(288) scale(0.56)'/%3E%3C/g%3E%3Ccircle r='5' fill='%23f8e0b0'/%3E%3Ccircle r='5' fill='none' stroke='%23d68a62' stroke-width='2' stroke-linecap='round' stroke-dasharray='0 5.2'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23pet' transform='translate(12 12) scale(0.46)'/%3E%3C/svg%3E")}
 </style>
 <style>
-.copie{--m:calc(112px + var(--ga));position:relative;overflow:clip;background:
+.copie{--m:calc(112px + var(--ga));position:relative;overflow:hidden;overflow:clip;background:
  linear-gradient(90deg,transparent calc(var(--m) - 1px),var(--rose) calc(var(--m) - 1px) calc(var(--m) + 1px),transparent calc(var(--m) + 1px)),
  repeating-linear-gradient(0deg,var(--line) 0 1px,transparent 1px 32px),
  repeating-linear-gradient(0deg,var(--line2) 0 1px,transparent 1px 8px),
  repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 32px),var(--bg);
- display:grid;grid-template-columns:var(--m) minmax(0,1fr);padding-block:calc(104px + var(--ht)) 40px}
+ display:grid;grid-template-columns:var(--m) minmax(0,1fr);padding-top:calc(104px + var(--ht));padding-bottom:40px}
 .guirl,.brin,.bq{position:absolute;height:auto;overflow:visible;pointer-events:none}
 .guirl{right:0;top:0;width:min(100%,420px)}
 .note{--n:104px;position:relative;display:grid;place-content:center;text-align:center;width:var(--n);height:var(--n)}
 .note b{display:block;font-size:calc(var(--n)*.36)}.note span{font-size:calc(var(--n)*.21)}
-.note svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.note div{position:relative}
+.note svg{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;overflow:visible}.note div{position:relative}
 .copie .note{margin-left:calc(2px + var(--ga))}
 .copie .t{position:relative;padding:0 16px 0 18px;max-width:760px}
 .copie h1{font-size:clamp(28px,8.5vw,52px);line-height:40px}.copie h1 span{white-space:nowrap}
-@media(min-width:720px){.copie{--m:calc(192px + var(--ga));padding-block:calc(40px + var(--ht)) 44px}.copie .note{--n:156px;margin-left:calc(16px + var(--ga))}.copie .t{padding-top:24px}.copie h1{line-height:56px}.guirl{width:calc(min(52vw,640px) - 2*var(--ga))}}
+@media(min-width:720px){.copie{--m:calc(192px + var(--ga));padding-top:calc(40px + var(--ht));padding-bottom:44px}.copie .note{--n:156px;margin-left:calc(16px + var(--ga))}.copie .t{padding-top:24px}.copie h1{line-height:56px}.guirl{width:calc(min(52vw,640px) - 2*var(--ga))}}
 .copie p{margin-top:8px;line-height:24px;font-size:17px;background:var(--bg);width:fit-content;padding-right:8px}
 .copie .btn{margin-top:16px}
-.pose{position:relative;max-width:660px;margin-block:30px 44px;padding:18px;border-radius:18px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);display:grid;gap:8px}
+.pose{position:relative;max-width:660px;margin-top:30px;margin-bottom:44px;padding:18px;border-radius:18px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);display:grid;gap:8px}
 .pose::after{content:"";position:absolute;right:14px;top:-26px;width:60px;height:44px;background:var(--coin)}
 .pose h2{font-size:22px;padding-right:64px}.pose .act{margin:6px 0 0}
-.pose svg{width:19px;height:23px;vertical-align:-4px;margin-inline:1px 3px}
-.band{position:relative;padding-block:36px 52px;background:var(--c)}
-.band::before{content:"";position:absolute;inset:-13px 0 auto;height:14px;background:radial-gradient(circle at 50% 100%,var(--c) 13.5px,transparent 14px) 50% 0/28px 14px repeat-x}
+.pose svg{width:19px;height:23px;vertical-align:-4px;margin-left:1px;margin-right:3px}
+.band{position:relative;padding-top:36px;padding-bottom:52px;background:var(--c)}
+.band::before{content:"";position:absolute;top:-13px;right:0;bottom:auto;left:0;height:14px;background:radial-gradient(circle at 50% 100%,var(--c) 13.5px,transparent 14px) 50% 0/28px 14px repeat-x}
 .brin{right:max(10px,2.5vw,var(--dr));top:-28px;width:clamp(108px,30vw,210px)}
 .band h2{font-size:clamp(28px,6vw,38px);padding-right:clamp(108px,30vw,220px)}
 .band h2 small{display:block;font:400 16px/1.4 "Source Sans 3",sans-serif;margin-top:4px}
 .exams{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 clamp(40px,5vw,64px);align-items:start;margin-top:14px}
-.ex summary{display:grid;grid-template-columns:minmax(0,1fr) auto 12px;gap:12px;align-items:center;min-height:64px;padding:10px 2px 10px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 45%,transparent);cursor:pointer;list-style:none}
+.ex summary{display:grid;grid-template-columns:minmax(0,1fr) auto 12px;gap:12px;align-items:center;min-height:64px;padding:10px 2px 10px 0;border-bottom:1px solid rgba(75,42,53,0.45);cursor:pointer;list-style:none}
 .ex summary::-webkit-details-marker{display:none}
 .ex summary::after{content:"";width:9px;height:9px;border:solid var(--ink);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg)}
 .ex[open] summary{border-bottom:2px solid var(--ink)}.ex[open] summary::after{transform:translateY(2px) rotate(-135deg)}
 .ex[open]{margin-bottom:20px}
 .ex h3{font-size:18px;line-height:1.25}
 .ex summary .red{font-size:28px}.ex small{display:block;font-size:15px;line-height:1.3;margin-top:3px}
-.row{display:grid;grid-template-columns:54px minmax(0,1fr) auto;gap:10px;align-items:center;min-height:60px;padding:8px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 24%,transparent);text-decoration:none;line-height:1.3}
+.row{display:grid;grid-template-columns:54px minmax(0,1fr) auto;gap:10px;align-items:center;min-height:60px;padding:8px 0;border-bottom:1px solid rgba(75,42,53,0.24);text-decoration:none;line-height:1.3}
 .row .st{font-size:15px;text-align:right}.row .red{font-size:28px}
 .row:hover .ti{text-decoration:underline;text-underline-offset:3px}
 </style>
-<main id="v" tabindex="-1" style="outline:0"><p class="wrap" style="padding-block:48px">Chargement des chapitres…</p></main>
+<main id="v" tabindex="-1" style="outline:0"><p class="wrap" style="padding-top:48px;padding-bottom:48px">Chargement des chapitres…</p></main>
 <style>
 .bar{position:sticky;top:0;z-index:5;padding-top:var(--ht);background:var(--bg);border-bottom:1px solid var(--line)}
 .bar .wrap{display:flex;align-items:center;gap:14px;min-height:56px}
@@ -119,7 +119,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .bar .w{flex:1;font-size:15px;color:var(--soft);line-height:1.25}
 .bar .tm{font-variant-numeric:tabular-nums;font-size:15px;flex:none}
 .pg{height:6px;background:var(--line)}.pg i{display:block;position:relative;height:100%;background:var(--rose)}.pg i::after{content:"";position:absolute;right:-18px;top:-9px;width:24px;height:24px;background:var(--fleur)}
-.dos{padding-block:24px 0}
+.dos{padding-top:24px;padding-bottom:0}
 .dos h1{font-size:clamp(25px,6vw,34px)}
 .g{position:relative}.bq{right:0;top:0;width:88px}.bq~h1{padding-right:92px}
 .eno{position:relative;margin-top:28px;padding:18px;border-radius:18px;display:grid;gap:12px}
@@ -132,12 +132,12 @@ fieldset{border:0;margin:28px 0 0;padding:0}
 legend{padding:0;font-size:20px;line-height:1.35;font-weight:600}
 .ty{display:block;font-size:15px;font-weight:400;color:var(--soft);margin-bottom:4px}
 .opt{display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;align-items:start;margin-top:10px;padding:12px 14px;border-radius:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);cursor:pointer;line-height:1.4}
-.opt input{appearance:none;margin:0;width:24px;height:24px;border:2px solid var(--soft);border-radius:8px;background:var(--bg);display:grid;place-content:center;cursor:pointer}
+.opt input{-webkit-appearance:none;appearance:none;margin:0;width:24px;height:24px;border:2px solid var(--soft);border-radius:8px;background:var(--bg);display:grid;place-content:center;cursor:pointer}
 .opt input[type=radio]{border-radius:50%}
 .opt input:checked{background:var(--pen);border-color:var(--pen)}
 .opt input:checked::before{content:"";width:12px;height:6px;border:solid var(--onpen);border-width:0 0 3px 3px;transform:translateY(-2px) rotate(-45deg)}
-.opt:has(input:checked){background:var(--okbg);box-shadow:inset 0 0 0 2px var(--pen)}
-.opt:has(input:focus-visible){outline:3px solid var(--pen);outline-offset:2px}.opt input:focus-visible{outline:0}
+.opt.on{background:var(--okbg);box-shadow:inset 0 0 0 2px var(--pen)}
+@supports selector(:has(a)){.opt:has(input:focus-visible){outline:3px solid var(--pen);outline-offset:2px}.opt input:focus-visible{outline:0}}
 .tx{width:100%;min-height:52px;margin-top:12px;padding:12px 14px;font:inherit;font-size:17px;color:inherit;background:var(--card);border:2px solid var(--soft);border-radius:16px}
 .tcs{margin-top:12px;padding:14px 16px;border-radius:10px;background:var(--card);display:grid;gap:8px}
 .act{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:22px 0 calc(56px + var(--bs))}
@@ -159,8 +159,8 @@ legend{padding:0;font-size:20px;line-height:1.35;font-weight:600}
 .pr{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;padding:9px 10px;border-radius:12px;margin-top:4px;line-height:1.4}
 .pr>b{font-size:15px;line-height:1.6}
 .pr.v>b{color:var(--leaf)}.pr.f>b{color:var(--soft);font-weight:600}.pr.v .x{font-weight:600}
-.pr.bad{background:var(--redbg);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--red) 38%,transparent)}
-.pr .w{display:block;margin:4px 0 2px;padding-left:10px;border-left:2px solid color-mix(in srgb,var(--soft) 45%,transparent)}.pr .w::first-letter{text-transform:uppercase}.pr em{display:block;font-style:normal;font-size:15px;color:var(--soft)}.pr.bad em{color:var(--red);font-weight:600}
+.pr.bad{background:var(--redbg);box-shadow:inset 0 0 0 1.5px rgba(181,38,63,0.38)}
+.pr .w{display:block;margin:4px 0 2px;padding-left:10px;border-left:2px solid rgba(123,84,97,0.45)}.pr .w::first-letter{text-transform:uppercase}.pr em{display:block;font-style:normal;font-size:15px;color:var(--soft)}.pr.bad em{color:var(--red);font-weight:600}
 .exp{margin-top:12px;padding-left:16px;border-left:2px solid var(--line)}
 .exp small{display:block;margin-top:6px;font-size:14px;color:var(--soft)}
 .ans{margin-top:8px;display:grid;gap:4px}
@@ -169,14 +169,14 @@ legend{padding:0;font-size:20px;line-height:1.35;font-weight:600}
 .saut{display:none}
 @media(min-width:900px){
 .wrap,.main{max-width:1240px}
-.duo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start;padding-block:0}
+.duo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start;padding-top:0;padding-bottom:0}
 .duo>.g{position:sticky;top:calc(63px + var(--ht));max-height:calc(100vh - 63px - var(--ht));max-height:calc(100dvh - 63px - var(--ht));overflow-y:auto;padding:30px clamp(14px,1.6vw,24px) calc(28px + var(--bs)) 4px;margin-left:-4px}
 .duo>.d{min-height:calc(100vh - 63px - var(--ht));min-height:calc(100dvh - 63px - var(--ht));padding:30px 0 0 72px;background:var(--tige) repeat-y}.bq{right:14px;top:16px;width:120px}.bq~h1{padding-right:128px}.res h1{font-size:clamp(25px,2.5vw,34px)}
 .d>:first-child{margin-top:0}.d>.cq:first-child{padding-top:0;border-top:0}
 .g .dots{grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:8px}.dots button{height:48px}
 .saut{display:grid}.saut button{display:flex;align-items:center;justify-content:center;gap:7px}.saut b{font-weight:600}.saut .red{font-size:22px}.saut .ko{background:var(--redbg)}
 }
-footer{padding-block:20px calc(48px + var(--bs))}
+footer{padding-top:20px;padding-bottom:calc(48px + var(--bs))}
 footer::before{content:"";display:block;height:48px;margin-bottom:16px;background:var(--guirlande) 50% 0 repeat-x}
 footer details{border-bottom:1px solid var(--line)}
 footer summary{min-height:48px;padding:12px 0;font-weight:700;cursor:pointer}
@@ -198,9 +198,16 @@ footer p{margin-top:16px;color:var(--soft);font-size:15px}
 <p>Version du 30 décembre 2026.</p>
 </div></footer>
 <script>
-{
+(function(){var vu;function dire(t){var v=document.getElementById("v");if(vu||!v||v.textContent.indexOf("Chargement")!==0)return;vu=1;
+v.innerHTML='<div class="wrap" style="padding-top:48px;padding-bottom:48px"><h1>L’appli n’a pas pu démarrer sur cet appareil</h1><p style="margin-top:12px">Envoie une capture de cet écran pour qu’on la corrige.</p><p style="margin-top:12px;font-size:15px"></p><div class="act"><button class="btn" onclick="location.reload()">Réessayer</button></div></div>';
+v.querySelectorAll("p")[1].textContent=t+" · "+navigator.userAgent}
+addEventListener("error",function(e){dire(e.message+" (ligne "+e.lineno+")")});
+addEventListener("unhandledrejection",function(e){dire(String(e.reason))})})();
+</script>
+<script>
+(function(){
 const IDX=[{"id":"uro","nom":"Urologie","ex":[{"id":"uro1","n":1,"titre":"Infections urinaires","sets":[{"id":"uro1-dp1","type":"DP","n":1,"titre":"Homme fébrile avec brûlures mictionnelles","src":"d’après mai 2022, DP 1","nq":7},{"id":"uro1-kfp1","type":"KFP","n":1,"titre":"Douleur lombaire fébrile","src":"d’après mars 2022 et janvier 2026, KFP 1","nq":3},{"id":"uro1-qi","type":"QI","n":0,"titre":"7 questions isolées","nq":7}]},{"id":"uro2","n":2,"titre":"Colique néphrétique, lithiase et douleurs lombaires","sets":[{"id":"uro2-dp1","type":"DP","n":1,"titre":"Douleur lombaire brutale chez un conducteur d’engins","src":"d’après novembre 2022","nq":7},{"id":"uro2-dp2","type":"DP","n":2,"titre":"La douleur devient fébrile","src":"d’après janvier 2020","nq":5},{"id":"uro2-qi","type":"QI","n":0,"titre":"5 questions isolées","nq":5}]},{"id":"uro3","n":3,"titre":"Hématurie","sets":[{"id":"uro3-dp1","type":"DP","n":1,"titre":"Urines rouges chez un fumeur","src":"d’après janvier 2026, DP 3","nq":6},{"id":"uro3-kfp1","type":"KFP","n":1,"titre":"Hématurie et impossibilité d’uriner","src":"d’après les annales, KFP 7","nq":3},{"id":"uro3-qi","type":"QI","n":0,"titre":"5 questions isolées","nq":5}]},{"id":"uro4","n":4,"titre":"Tumeurs de vessie","sets":[{"id":"uro4-dp1","type":"DP","n":1,"titre":"Brûlures urinaires à ECBU stérile","src":"cas construit à partir de la ronéo 2026","nq":6},{"id":"uro4-qi","type":"QI","n":0,"titre":"5 questions isolées","nq":5}]},{"id":"uro5","n":5,"titre":"Tumeurs du rein","sets":[{"id":"uro5-dp1","type":"DP","n":1,"titre":"Masse rénale de découverte fortuite","src":"d’après mars 2022","nq":8},{"id":"uro5-qi","type":"QI","n":0,"titre":"7 questions isolées","nq":7}]},{"id":"uro6","n":6,"titre":"Troubles de la miction et incontinence urinaire","sets":[{"id":"uro6-dp1","type":"DP","n":1,"titre":"Fuites d’urine chez une femme de 66 ans","src":"d’après janvier 2026, DP 1","nq":8},{"id":"uro6-dp2","type":"DP","n":2,"titre":"Six levers par nuit","src":"d’après la ronéo n° 38 et les annales de 2022","nq":4},{"id":"uro6-qi","type":"QI","n":0,"titre":"8 questions isolées","nq":8}]},{"id":"uro7","n":7,"titre":"Tuméfaction pelvienne chez la femme (prolapsus)","sets":[{"id":"uro7-dp1","type":"DP","n":1,"titre":"Sensation de boule vaginale","src":"d’après les annales de 2022","nq":6},{"id":"uro7-qi","type":"QI","n":0,"titre":"4 questions isolées","nq":4}]},{"id":"uro8","n":8,"titre":"Hypertrophie bénigne de la prostate","sets":[{"id":"uro8-dp1","type":"DP","n":1,"titre":"Un jet qui faiblit","src":"d’après janvier 2026, DP 2, et les annales de 2022","nq":9},{"id":"uro8-qi","type":"QI","n":0,"titre":"6 questions isolées","nq":6}]},{"id":"uro9","n":9,"titre":"Rétention aiguë d’urine","sets":[{"id":"uro9-dp1","type":"DP","n":1,"titre":"Impossibilité d’uriner et fièvre","src":"d’après la ronéo n° 39, DP 1","nq":6},{"id":"uro9-qi","type":"QI","n":0,"titre":"7 questions isolées","nq":7}]},{"id":"uro10","n":10,"titre":"Cancer de la prostate","sets":[{"id":"uro10-dp1","type":"DP","n":1,"titre":"Un PSA à 6,5","src":"d’après les annales de 2022, DP 1","nq":8},{"id":"uro10-dp2","type":"DP","n":2,"titre":"Prostate pierreuse","src":"d’après la ronéo n° 39, DP 2","nq":6},{"id":"uro10-qi","type":"QI","n":0,"titre":"7 questions isolées","nq":7}]},{"id":"uro11","n":11,"titre":"Tumeurs du testicule","sets":[{"id":"uro11-dp1","type":"DP","n":1,"titre":"Bourse lourde chez un homme de 31 ans","src":"d’après la ronéo n° 39, DP 3","nq":6},{"id":"uro11-qi","type":"QI","n":0,"titre":"5 questions isolées","nq":5}]},{"id":"uro12","n":12,"titre":"Pathologie génito-scrotale","sets":[{"id":"uro12-kfp1","type":"KFP","n":1,"titre":"Douleur testiculaire brutale","src":"d’après les annales, KFP 6","nq":4},{"id":"uro12-dp1","type":"DP","n":1,"titre":"Grosse bourse douloureuse et fièvre","src":"cas construit à partir de la ronéo n° 35","nq":4},{"id":"uro12-qi","type":"QI","n":0,"titre":"6 questions isolées","nq":6}]},{"id":"uro13","n":13,"titre":"Dysfonction érectile et sexualité","sets":[{"id":"uro13-dp1","type":"DP","n":1,"titre":"Troubles de l’érection chez un diabétique","src":"cas construit à partir de la ronéo n° 35 et des annales","nq":5},{"id":"uro13-qi","type":"QI","n":0,"titre":"6 questions isolées","nq":6}]},{"id":"uro14","n":14,"titre":"Transidentités et parcours de transition","sets":[{"id":"uro14-qi","type":"QI","n":0,"titre":"4 questions isolées","nq":4}]}]},{"id":"neph","nom":"Néphrologie","ex":[{"id":"neph1","n":1,"titre":"Histologie et physiologie rénale","sets":[{"id":"neph1-qi","type":"QI","n":0,"titre":"8 questions isolées","nq":8}]},{"id":"neph2","n":2,"titre":"Élévation de la créatininémie","sets":[{"id":"neph2-dp1","type":"DP","n":1,"titre":"Une créatinine à 23 mg/L","src":"d’après janvier 2021, QROC 4","nq":5},{"id":"neph2-qi","type":"QI","n":0,"titre":"5 questions isolées","nq":5}]},{"id":"neph3","n":3,"titre":"Insuffisance rénale aiguë","sets":[{"id":"neph3-dp1","type":"DP","n":1,"titre":"Diarrhée sous IEC et AINS","src":"d’après août 2021 et les annales de 2022","nq":7},{"id":"neph3-dp2","type":"DP","n":2,"titre":"Anurie","src":"cas construit à partir des ronéos n° 23 et 24","nq":4},{"id":"neph3-kfp1","type":"KFP","n":1,"titre":"Diarrhée et hypokaliémie","src":"d’après les annales, KFP 1","nq":3},{"id":"neph3-qi","type":"QI","n":0,"titre":"5 questions isolées","nq":5}]},{"id":"neph4","n":4,"titre":"Troubles de l’hydratation et de la natrémie","sets":[{"id":"neph4-dp1","type":"DP","n":1,"titre":"Confusion sous antidépresseur","src":"d’après 2021, 2022 et janvier 2026, KFP 3","nq":6},{"id":"neph4-dp2","type":"DP","n":2,"titre":"Confusion et tabagisme","src":"d’après janvier 2019","nq":2},{"id":"neph4-dp3","type":"DP","n":3,"titre":"Patiente âgée fébrile","src":"cas construit à partir de la ronéo","nq":3},{"id":"neph4-qi","type":"QI","n":0,"titre":"5 questions isolées","nq":5}]},{"id":"neph5","n":5,"titre":"Dyskaliémies","sets":[{"id":"neph5-dp1","type":"DP","n":1,"titre":"Kaliémie à 7,2","src":"d’après janvier 2026, DP 4","nq":6},{"id":"neph5-dp2","type":"DP","n":2,"titre":"Crampes et diurétique","src":"cas construit à partir de la ronéo n° 18","nq":4},{"id":"neph5-qi","type":"QI","n":0,"titre":"4 questions isolées","nq":4}]},{"id":"neph6","n":6,"titre":"Équilibre acido-basique","sets":[{"id":"neph6-dp1","type":"DP","n":1,"titre":"Acidose après diarrhée","src":"d’après 2022, session 2, DP 4","nq":5},{"id":"neph6-dp2","type":"DP","n":2,"titre":"Polypnée et altération de l’état général","src":"cas construit à partir de la ronéo n° 19","nq":2},{"id":"neph6-qi","type":"QI","n":0,"titre":"5 questions isolées","nq":5}]},{"id":"neph7","n":7,"titre":"Maladie rénale chronique : diagnostic, stades et néphroprotection","sets":[{"id":"neph7-dp1","type":"DP","n":1,"titre":"Bilan annuel d’un hypertendu","src":"d’après janvier 2021 et la ronéo n° 20","nq":6},{"id":"neph7-kfp1","type":"KFP","n":1,"titre":"Diabétique « un peu pris des reins »","src":"d’après les annales, KFP 4, et la ronéo n° 36","nq":3},{"id":"neph7-dp2","type":"DP","n":2,"titre":"Insuffisance rénale aiguë sur chronique","src":"d’après la ronéo n° 21, « base pour un KFP »","nq":3},{"id":"neph7-qi","type":"QI","n":0,"titre":"4 questions isolées","nq":4}]},{"id":"neph8","n":8,"titre":"Complications de la maladie rénale chronique, dialyse et transplantation","sets":[{"id":"neph8-dp1","type":"DP","n":1,"titre":"DFG à 14","src":"d’après janvier 2026, DP 6","nq":6},{"id":"neph8-qi","type":"QI","n":0,"titre":"6 questions isolées","nq":6}]},{"id":"neph9","n":9,"titre":"Néphropathies diabétique, héréditaires, interstitielles et vasculaires chroniques","sets":[{"id":"neph9-dp1","type":"DP","n":1,"titre":"Albuminurie chez un diabétique","src":"d’après janvier 2021, QROC 2","nq":4},{"id":"neph9-dp2","type":"DP","n":2,"titre":"Gros reins et fièvre","src":"d’après les annales de KFP","nq":3},{"id":"neph9-qi","type":"QI","n":0,"titre":"5 questions isolées","nq":5}]},{"id":"neph10","n":10,"titre":"Syndrome œdémateux et syndrome néphrotique","sets":[{"id":"neph10-dp1","type":"DP","n":1,"titre":"Œdèmes chez un homme de 63 ans","src":"d’après janvier 2020 et janvier 2026, DP 5","nq":9},{"id":"neph10-dp2","type":"DP","n":2,"titre":"Œdème des paupières chez une femme de 38 ans","src":"d’après 2022, session 2","nq":5},{"id":"neph10-qi","type":"QI","n":0,"titre":"5 questions isolées","nq":5}]},{"id":"neph11","n":11,"titre":"Glomérulonéphrites","sets":[{"id":"neph11-dp1","type":"DP","n":1,"titre":"Dyspnée et créatinine à 71","src":"d’après 2022, session 1, DP 5","nq":7},{"id":"neph11-dp2","type":"DP","n":2,"titre":"Éruption du visage et urines foncées","src":"d’après 2022, session 1, DP","nq":4},{"id":"neph11-qi","type":"QI","n":0,"titre":"6 questions isolées","nq":6}]},{"id":"neph12","n":12,"titre":"Néphropathies vasculaires et microangiopathies","sets":[{"id":"neph12-kfp1","type":"KFP","n":1,"titre":"Diarrhée sanglante chez un garçon","src":"d’après les annales, KFP 2","nq":3},{"id":"neph12-dp1","type":"DP","n":1,"titre":"Orteils bleus","src":"d’après janvier 2026, QI 14","nq":4},{"id":"neph12-qi","type":"QI","n":0,"titre":"5 questions isolées","nq":5}]}]},{"id":"npat","nom":"Néphropathies","ex":[{"id":"npat1","n":1,"titre":"Classer une néphropathie, lire les urines, décider d’une biopsie","sets":[{"id":"npat1-dp1","type":"DP","n":1,"titre":"Lombalgies et fatigue","src":"cas original, d’après la ronéo n° 32","nq":6},{"id":"npat1-dp2","type":"DP","n":2,"titre":"Une biopsie à préparer","src":"cas original, d’après janvier 2020 et la ronéo n° 32","nq":6},{"id":"npat1-qi","type":"QI","n":0,"titre":"9 questions isolées","nq":9}]},{"id":"npat2","n":2,"titre":"Nécrose tubulaire aiguë et néphrites interstitielles aiguës","sets":[{"id":"npat2-dp1","type":"DP","n":1,"titre":"Oligurie en réanimation","src":"cas original, d’après les ronéos n° 23, 24 et 32","nq":7},{"id":"npat2-dp2","type":"DP","n":2,"titre":"Fièvre et éruption après une sinusite","src":"cas original, d’après la ronéo n° 32","nq":6},{"id":"npat2-kfp1","type":"KFP","n":1,"titre":"Retrouvé au sol","src":"cas original, d’après la ronéo n° 32","nq":3},{"id":"npat2-qi","type":"QI","n":0,"titre":"7 questions isolées","nq":7}]},{"id":"npat3","n":3,"titre":"Syndrome néphrotique","sets":[{"id":"npat3-dp1","type":"DP","n":1,"titre":"Un enfant aux paupières gonflées","src":"cas original, d’après la ronéo n° 33","nq":7},{"id":"npat3-dp2","type":"DP","n":2,"titre":"Œdèmes et anticorps positifs","src":"cas original, d’après 2022, session 1 et 2022-2023","nq":6},{"id":"npat3-qi","type":"QI","n":0,"titre":"10 questions isolées","nq":10}]},{"id":"npat4","n":4,"titre":"Hématurie, syndrome néphritique et glomérulonéphrite rapidement progressive","sets":[{"id":"npat4-dp1","type":"DP","n":1,"titre":"Urines rouges pendant un rhume","src":"cas original, d’après les QI de 2022 et 2022-2023","nq":7},{"id":"npat4-dp2","type":"DP","n":2,"titre":"Impétigo puis urines « Coca-Cola »","src":"cas original, d’après la ronéo n° 33","nq":7},{"id":"npat4-dp3","type":"DP","n":3,"titre":"Crachats de sang chez un jeune fumeur","src":"cas original, d’après la ronéo n° 33 et la structure du DP de 2022","nq":6},{"id":"npat4-kfp1","type":"KFP","n":1,"titre":"Fatigue, toux et pied tombant","src":"cas original, d’après les KFP 2 et 5 des annales","nq":3},{"id":"npat4-qi","type":"QI","n":0,"titre":"11 questions isolées","nq":11}]},{"id":"npat5","n":5,"titre":"Néphropathie diabétique","sets":[{"id":"npat5-dp1","type":"DP","n":1,"titre":"Diabète de type 1 et projet de grossesse","src":"cas original, d’après la ronéo n° 33 et le KFP 4","nq":6},{"id":"npat5-dp2","type":"DP","n":2,"titre":"Un diabétique qui ne rentre pas dans le cadre","src":"cas original, d’après les ronéos n° 21 et 33","nq":6},{"id":"npat5-qi","type":"QI","n":0,"titre":"7 questions isolées","nq":7}]},{"id":"npat6","n":6,"titre":"Néphropathies vasculaires, aiguës et chroniques","sets":[{"id":"npat6-dp1","type":"DP","n":1,"titre":"Une HTA devenue résistante","src":"cas original, d’après la ronéo n° 34","nq":7},{"id":"npat6-kfp1","type":"KFP","n":1,"titre":"HTA à 29 ans","src":"cas original, d’après la ronéo n° 34","nq":3},{"id":"npat6-dp2","type":"DP","n":2,"titre":"Une baisse lente du DFG","src":"cas original, d’après les ronéos n° 21 et 34 et l’annale de 2021","nq":6},{"id":"npat6-dp3","type":"DP","n":3,"titre":"Confusion, ecchymoses et plaquettes à 9 000","src":"cas original, d’après la ronéo n° 34","nq":5},{"id":"npat6-dp4","type":"DP","n":4,"titre":"Douleur lombaire et pouls irrégulier","src":"cas original, d’après la ronéo n° 34","nq":5},{"id":"npat6-qi","type":"QI","n":0,"titre":"9 questions isolées","nq":9}]},{"id":"npat7","n":7,"titre":"Néphropathies interstitielles chroniques et héréditaires","sets":[{"id":"npat7-dp1","type":"DP","n":1,"titre":"Boire et uriner sans arrêt","src":"cas original, d’après les ronéos n° 21 et 30","nq":6},{"id":"npat7-dp2","type":"DP","n":2,"titre":"Faut-il me dépister ?","src":"cas original, d’après la ronéo n° 21","nq":6},{"id":"npat7-qi","type":"QI","n":0,"titre":"7 questions isolées","nq":7}]},{"id":"npat8","n":8,"titre":"Épreuve blanche : tout mélangé","sets":[{"id":"npat8-dp1","type":"DP","n":1,"titre":"Dossier 1","src":"cas original","nq":6},{"id":"npat8-dp2","type":"DP","n":2,"titre":"Dossier 2","src":"cas original","nq":6},{"id":"npat8-dp3","type":"DP","n":3,"titre":"Dossier 3","src":"cas original","nq":6},{"id":"npat8-kfp1","type":"KFP","n":1,"titre":"Dossier court 1","src":"cas original","nq":3},{"id":"npat8-kfp2","type":"KFP","n":2,"titre":"Dossier court 2","src":"cas original","nq":3},{"id":"npat8-qi","type":"QI","n":0,"titre":"15 questions isolées","nq":15}]}]}];
-const VERSION="798f8e2023",L="ABCDEFGHIJKL",KEY="uro-nephro-med3",$=id=>document.getElementById(id),V=$("v");
+const VERSION="b237fc6538",L="ABCDEFGHIJKL",KEY="uro-nephro-med3",$=id=>document.getElementById(id),V=$("v");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const nf=(x,d=1)=>x.toLocaleString("fr-FR",{maximumFractionDigits:d});
 let invite=null;addEventListener("beforeinstallprompt",e=>{e.preventDefault();invite=e;poser()});addEventListener("appinstalled",()=>{invite=null;poser()});
@@ -210,7 +217,7 @@ let S={},view={},only=false,last=null,part="",ouverts=[IDX[0].ex[0].id];
 try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
 try{ouverts=JSON.parse(localStorage.getItem(KEY+"-ouverts"))||ouverts}catch{}
 const local=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
-const st=id=>S[id]??={a:{},i:0,d:0,el:0,t:0};
+const st=id=>S[id]||(S[id]={a:{},i:0,d:0,el:0,t:0});
 function save(id){S[id].t=Date.now();local()}
 async function data(id){const k=META[id].s.id;if(!cache[k]){const r=await fetch("data/"+k+".json");if(!r.ok)throw 0;cache[k]=await r.json()}return cache[k].find(x=>x.id===id)}
 
@@ -256,7 +263,7 @@ function field(q,i,a){
  if(q.f==="QROC")return`<label class="ty" for="r${i}" style="margin-top:12px">Ta réponse</label><input class="tx" id="r${i}" data-q="${i}" autocomplete="off" autocapitalize="sentences" value="${esc(a||"")}">`;
  if(q.f==="TCS")return`<div class="tcs"><p>${lk(q)[2]} <b>${esc(q.h)}</b></p><p>et que tu apprends : <b>${esc(q.n)}</b></p><p>l’${lk(q)[0]} devient :</p></div>`+lk(q)[1].map((t,j)=>`<label class="opt"><input type="radio" name="q${i}" id="q${i}-${j}" data-q="${i}" value="${j-2}" ${a===j-2?"checked":""}><span><b>${j>2?"+":j<2?"−":""}${Math.abs(j-2)}</b> · ${t}</span></label>`).join("");
  const k=q.f==="QRU"?"radio":"checkbox";
- return q.p.map((p,j)=>`<label class="opt"><input type="${k}" name="q${i}" id="q${i}-${j}" data-q="${i}" value="${j}" ${(a||[]).includes(j)?"checked":""}><span><b>${L[j]}.</b> ${esc(p)}</span></label>`).join("")}
+ return q.p.map((p,j)=>`<label class="opt${(a||[]).includes(j)?" on":""}"><input type="${k}" name="q${i}" id="q${i}-${j}" data-q="${i}" value="${j}" ${(a||[]).includes(j)?"checked":""}><span><b>${L[j]}.</b> ${esc(p)}</span></label>`).join("")}
 const mine=(q,a)=>q.f==="QROC"?[a||"sans réponse"]:q.f==="TCS"?[a==null?"sans réponse":(a>0?"+":a<0?"−":"")+Math.abs(a)+" · "+lk(q)[1][a+2]]:(a||[]).length?[...a].sort((x,y)=>x-y).map(j=>L[j]+". "+q.p[j]):["sans réponse"];
 
 function run(set){const id=set.id,s=st(id),dp=set.type!=="QI",[t1,t2]=tete(id),i=Math.min(s.i,set.q.length-1),q=set.q[i];
@@ -278,7 +285,7 @@ function block(set,i,s,ctx){const q=set.q[i],a=s.a[i],p=pts(q,a,s.ov?.[i]);let r
  return`<article class="cq" data-i="${i}">${ctx||""}${q.c?`<p class="cx" style="${col(set.id)}">${esc(q.c)}</p>`:""}<div class="hd"><h2>${i+1}. ${esc(q.e)}</h2><span class="red">${nf(p,2)}</span></div>${r}${q.t?`<div class="exp"><p>${esc(q.t)}</p></div>`:""}</article>`}
 
 function corr(set){const id=set.id,s=st(id),[t1,t2]=tete(id),nx=ORDER[ORDER.indexOf(id)+1],er=s.e,pt=set.q.map((q,i)=>pts(q,s.a[i],s.ov?.[i])),vu=i=>!only||pt[i]<1;
- V.innerHTML=bar(META[id].e.id,lieu(id))+`<div class="wrap main dos duo"><div class="g"><div class="res"><div><h1>${t1}</h1><p>${t2}, fait en ${mm(s.el)}${s.h?.length?`. Tentative précédente : ${nf(s.h.at(-1))}/${set.q.length}`:""}</p></div>${note(nf(s.s),set.q.length)}</div>
+ V.innerHTML=bar(META[id].e.id,lieu(id))+`<div class="wrap main dos duo"><div class="g"><div class="res"><div><h1>${t1}</h1><p>${t2}, fait en ${mm(s.el)}${s.h?.length?`. Tentative précédente : ${nf(s.h[s.h.length-1])}/${set.q.length}`:""}</p></div>${note(nf(s.s),set.q.length)}</div>
  ${er?`<div class="flt"><button id="f0" aria-pressed="${!only}">Toute la correction</button><button id="f1" aria-pressed="${only}">Mes erreurs (${er})</button></div>`:""}<nav class="dots saut" aria-label="Aller à une question">${set.q.map((q,i)=>vu(i)?`<button data-saut="${i}" class="${pt[i]<1?"ko":""}" aria-label="Question ${i+1}, ${nf(pt[i],2)} point"><b>${i+1}</b><span class="red">${nf(pt[i],2)}</span></button>`:"").join("")}</nav>${set.intro?`<div class="eno" style="${col(id)}"><p>${esc(set.intro)}</p></div>`:""}</div>
  <div class="d">${set.q.map((q,i)=>vu(i)?block(set,i,s):"").join("")}<div class="act fin">${nx?`<a class="btn" href="#${nx}">${suite(id,nx)}</a>`:""}<a class="btn alt" href="#${META[id].e.id}">Tous les chapitres</a><button class="btn alt" id="re">Refaire cette série</button></div></div></div>`;
  $("pied").hidden=true}
@@ -291,13 +298,14 @@ async function erreurs(){const tous=ORDER.filter(id=>S[id]?.d&&S[id].e),ps=IDX.f
 let tk=0;
 async function route(top){const h=location.hash.slice(1),k=++tk;let but;view={h};
  try{if(META[h]){const set=await data(h);if(k!==tk)return;view.set=set;last=META[h].e.id;st(h).d?corr(set):run(set)}else if(h==="erreurs"){last=null;await erreurs()}else but=home(h)}
- catch{V.innerHTML=`<div class="wrap" style="padding-block:48px"><p>Cette série n’a pas pu être chargée. Vérifie ta connexion.</p><div class="act"><button class="btn" id="rt">Réessayer</button><a class="btn alt" href="#accueil">Tous les chapitres</a></div></div>`}
+ catch{V.innerHTML=`<div class="wrap" style="padding-top:48px;padding-bottom:48px"><p>Cette série n’a pas pu être chargée. Vérifie ta connexion.</p><div class="act"><button class="btn" id="rt">Réessayer</button><a class="btn alt" href="#accueil">Tous les chapitres</a></div></div>`}
  if(top!==false){scrollTo(0,0);if(top!==1)V.focus({preventScroll:true});if(but)$("c-"+but).scrollIntoView()}}
 function tick(){const e=$("tm");if(e&&view.set&&!st(view.set.id).d)e.textContent=Math.floor(st(view.set.id).el/60)+" min"}
 setInterval(()=>{if(!document.hidden&&view.set&&S[view.set.id]&&!S[view.set.id].d&&location.hash.slice(1)===view.set.id){S[view.set.id].el++;tick()}},1000);
 
 V.addEventListener("input",e=>{const i=e.target.dataset?.q;if(i==null||!view.set)return;const set=view.set,q=set.q[i],s=st(set.id);let a=read(q,+i);
  const mx=q.m||q.r?.length;if(q.f==="QRP"&&a.length>mx){e.target.checked=false;a=read(q,+i);const m=$("msg");m.hidden=false;m.textContent=`${mx} réponses au maximum : décoche-en une pour changer.`}else if($("msg"))$("msg").hidden=true;
+ V.querySelectorAll(".opt").forEach(l=>l.classList.toggle("on",l.querySelector("input").checked));
  s.a[i]=a;save(set.id)});
 V.addEventListener("toggle",e=>{const c=e.target.dataset?.ch;if(!c)return;ouverts=ouverts.filter(x=>x!==c);if(e.target.open)ouverts.push(c);try{localStorage.setItem(KEY+"-ouverts",JSON.stringify(ouverts))}catch{}},true);
 V.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.classList?.contains("tx")){e.preventDefault();($("ok")||V.querySelector(".act .btn:not(.alt)"))?.click()}});
@@ -307,7 +315,7 @@ V.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;c
  if(b.id==="installer"){const i=invite;invite=null;i.prompt();return i.userChoice.finally(poser)}
  if(b.dataset.saut!=null)return V.querySelector(`.cq[data-i="${b.dataset.saut}"]`).scrollIntoView();
  if(b.dataset.part!=null){part=b.dataset.part;return erreurs().then(()=>scrollTo(0,0))}
- if(b.dataset.ov!=null){const id=b.dataset.id,i=+b.dataset.ov;return data(id).then(x=>{const s=st(id);(s.ov??={})[i]=pts(x.q[i],s.a[i],s.ov?.[i])?0:1;s.s=+total(x,s).toFixed(2);s.e=x.q.filter((q,j)=>pts(q,s.a[j],s.ov?.[j])<1).length;save(id,1);const y=scrollY;view.set?corr(x):erreurs().then(()=>scrollTo(0,y));scrollTo(0,y)})}
+ if(b.dataset.ov!=null){const id=b.dataset.id,i=+b.dataset.ov;return data(id).then(x=>{const s=st(id);(s.ov=s.ov||{})[i]=pts(x.q[i],s.a[i],s.ov?.[i])?0:1;s.s=+total(x,s).toFixed(2);s.e=x.q.filter((q,j)=>pts(q,s.a[j],s.ov?.[j])<1).length;save(id,1);const y=scrollY;view.set?corr(x):erreurs().then(()=>scrollTo(0,y));scrollTo(0,y)})}
  if(!set)return;const s=st(set.id);
  if(b.id==="ok"){const i=s.i,q=set.q[i],a=read(q,i),m=need(q,a);if(m){$("msg").hidden=false;$("msg").textContent=m;return}
   s.a[i]=a;if(i===set.q.length-1)return finish(set);s.i++;save(set.id,1);run(set);(V.querySelector(".neuf")||$("cur")).scrollIntoView({block:"start"});const f=$("cur").querySelector("input");if(f&&(f.type!=="text"||matchMedia("(hover:hover)").matches))f.focus({preventScroll:true});return}
@@ -343,7 +351,7 @@ if("serviceWorker" in ici){const sw=ici.serviceWorker;let vu=Date.now();const de
 if(appli)ici.storage?.persist?.().catch(()=>{});
 
 route(CH[location.hash.slice(1)]?1:false);
-}
+})();
 </script>
 </body>
 </html>

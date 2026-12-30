@@ -27,7 +27,7 @@ self.addEventListener("activate", e => e.waitUntil((async () => {
 })()));
 
 let enCours = null;
-const verifier = () => enCours ??= (async () => {
+const verifier = () => enCours || (enCours = (async () => {
   const c = await caches.open(CACHE), recus = await prendre(TEXTES, "no-cache");
   let change = false;
   for (const [u, r] of recus) {
@@ -36,7 +36,7 @@ const verifier = () => enCours ??= (async () => {
   }
   if (change) for (const [u, r] of [...recus, ...await prendre(FIXES, "no-cache")]) await c.put(u, r);
   else for (const f of FIXES) if (!await c.match(adresse(f))) for (const [u, r] of await prendre([f], "default")) await c.put(u, r);
-})().catch(() => {}).finally(() => { enCours = null; });
+})().catch(() => {}).finally(() => { enCours = null; }));
 
 self.addEventListener("fetch", e => {
   if (e.request.method !== "GET") return;
